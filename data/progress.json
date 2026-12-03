@@ -2,7 +2,7 @@
   "schema_version": 1,
   "site": "cn",
   "username": "piao-16m",
-  "updated_at": "2026-12-01T19:13:12Z",
+  "updated_at": "2026-12-03T00:25:58Z",
   "hot100": {
     "total": 100,
     "solved": 50,
@@ -465,10 +465,7 @@
         "submitted_at": "2026-10-26T07:42:29Z"
       }
     ],
-    "newly_observed_slugs": [
-      "diameter-of-binary-tree",
-      "n-queens"
-    ]
+    "newly_observed_slugs": []
   },
   "coverage": {
     "source": "public_recent_ac_with_local_history",
