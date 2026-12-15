@@ -2,11 +2,11 @@
   "schema_version": 1,
   "site": "cn",
   "username": "piao-16m",
-  "updated_at": "2026-12-14T17:22:12Z",
+  "updated_at": "2026-12-15T21:38:26Z",
   "hot100": {
     "total": 100,
-    "solved": 50,
-    "percentage": 50.0
+    "solved": 51,
+    "percentage": 51.0
   },
   "categories": {
     "Backtracking": {
@@ -43,7 +43,7 @@
     },
     "Linked Lists": {
       "total": 14,
-      "solved": 7
+      "solved": 8
     },
     "Matrix": {
       "total": 4,
@@ -312,12 +312,6 @@
       "category": "Linked Lists"
     },
     {
-      "title": "Sort List",
-      "slug": "sort-list",
-      "difficulty": "Medium",
-      "category": "Linked Lists"
-    },
-    {
       "title": "Largest Rectangle in Histogram",
       "slug": "largest-rectangle-in-histogram",
       "difficulty": "Hard",
@@ -374,6 +368,12 @@
   ],
   "recent": {
     "submissions": [
+      {
+        "id": "763886999",
+        "title": "Sort List",
+        "slug": "sort-list",
+        "submitted_at": "2026-12-15T02:29:26Z"
+      },
       {
         "id": "762224905",
         "title": "N-Queens",
@@ -457,20 +457,16 @@
         "title": "Invert Binary Tree",
         "slug": "invert-binary-tree",
         "submitted_at": "2026-10-26T07:46:54Z"
-      },
-      {
-        "id": "757016177",
-        "title": "Maximum Depth of Binary Tree",
-        "slug": "maximum-depth-of-binary-tree",
-        "submitted_at": "2026-10-26T07:42:29Z"
       }
     ],
-    "newly_observed_slugs": []
+    "newly_observed_slugs": [
+      "sort-list"
+    ]
   },
   "coverage": {
     "source": "public_recent_ac_with_local_history",
     "is_complete": true,
-    "known_solved": 71,
-    "reported_solved": 71
+    "known_solved": 72,
+    "reported_solved": 72
   }
 }
