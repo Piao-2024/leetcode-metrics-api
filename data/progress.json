@@ -2,7 +2,7 @@
   "schema_version": 1,
   "site": "cn",
   "username": "piao-16m",
-  "updated_at": "2026-12-17T08:24:57Z",
+  "updated_at": "2026-12-18T08:12:17Z",
   "hot100": {
     "total": 100,
     "solved": 51,
@@ -369,6 +369,18 @@
   "recent": {
     "submissions": [
       {
+        "id": "764176276",
+        "title": "Longest Substring Without Repeating Characters",
+        "slug": "longest-substring-without-repeating-characters",
+        "submitted_at": "2026-12-17T10:43:39Z"
+      },
+      {
+        "id": "764175971",
+        "title": "Longest Substring Without Repeating Characters",
+        "slug": "longest-substring-without-repeating-characters",
+        "submitted_at": "2026-12-17T10:39:49Z"
+      },
+      {
         "id": "763886999",
         "title": "Sort List",
         "slug": "sort-list",
@@ -445,18 +457,6 @@
         "title": "Single Number",
         "slug": "single-number",
         "submitted_at": "2026-10-28T03:41:10Z"
-      },
-      {
-        "id": "757361249",
-        "title": "Number of Islands",
-        "slug": "number-of-islands",
-        "submitted_at": "2026-10-28T02:33:25Z"
-      },
-      {
-        "id": "757017638",
-        "title": "Invert Binary Tree",
-        "slug": "invert-binary-tree",
-        "submitted_at": "2026-10-26T07:46:54Z"
       }
     ],
     "newly_observed_slugs": []
